@@ -1,4 +1,4 @@
-# Caça ao tesouro: um agent harness do zero
+# Caça ao tesouro: um agent harness
 
 Um modelo de linguagem, sozinho, só recebe texto e devolve texto. Para que ele **aja** sobre um ambiente, alguém precisa escrever o código em volta dele: as ferramentas, a execução dos pedidos e o loop que o deixa trabalhar passo a passo. Esse código se chama **agent harness**.
 
